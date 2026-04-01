@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+home-credit-default-risk/
+artifacts/
+output_csv/
+output_plots/
+.DS_Store
